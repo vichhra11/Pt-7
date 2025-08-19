@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/fontawesome/css/all.css" />
+  <link rel="stylesheet" href="assets/bootstrap-5.3.7/css/bootstrap.css" />
+  <link rel="stylesheet" href="assets/css/theme.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+</head>
+
+<body>
+  <header>
+    <nav class="navbar bg-body-tertiary fixed-top navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand img-fluid" href="#">
+          <img src="assets/img/logo.png" alt="" class="card-img logo-img" />
+        </a> 
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+              <a class="navbar-brand img-fluid" href="#">
+                <img src="assets/img/logo.png" alt="" class="card-img logo-img" />
+              </a>
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body m-auto">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 ">
+              <li class="nav-item d-flex align-items-center fs-6 me-3">
+                <i class="bi bi-house-door-fill"></i>
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item d-flex align-items-center fs-6  me-3">
+                <i class="bi bi-grid-3x3-gap-fill"></i>
+                <a class="nav-link" href="#">Course</a>
+              </li>
+              <li class="nav-item d-flex align-items-center fs-6  me-3">
+                <i class="bi bi-people-fill"></i>
+                <a class="nav-link" href="#">Student</a>
+              </li>
+              <li class="nav-item d-flex align-items-center fs-6  me-3">
+                <i class="bi bi-briefcase-fill"></i>
+                <a class="nav-link" href="#">Project</a>
+              </li>
+              <li class="nav-item d-flex align-items-center fs-6  me-3">
+                <i class="fa-solid fa-user-tie"></i>
+                <a class="nav-link" href="#">Teacher</a>
+              </li>
+              <li class="nav-item d-flex align-items-center fs-6  me-3">
+                <i class="fa-solid fa-address-card"></i>
+                <a class="nav-link" href="#">About </a>
+              </li>
+              <li class="nav-item d-flex align-items-center fs-6">
+                <i class="fa-solid fa-message"></i>
+                <a class="nav-link" href="#">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="">
+          <div class="dropdown">
+            <button class="btn border-0" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fa-solid fa-sun"></i>
+            </button>
+            <ul class="dropdown-menu p-2">
+              <li class="bg-primary">
+                <button type="button" class="btn " data-bs-theme-value="light">ligh</button>
+              </li>
+              <li>
+                <button type="button" class="btn " data-bs-theme-value="dark">Dark</button>
+              </li>
+              <li>
+                <button type="button" class="btn " data-bs-theme-value="light">Auto</button>
+
+              </li>
+            </ul>
+          </div>
+
+        </div>
+        <!-- Modal-buttom -->
+        <i class="fa-solid fa-magnifying-glass" data-bs-toggle="modal" data-bs-target="#search-modal"></i>
+
+      </div>
+    </nav>
+  </header>
+  <main>
+    <!-- Modal -->
+    <div class="modal fade" id="search-modal" tabindex="-1" aria-labelledby="search-modal-label" aria-hidden="true"
+      data-bs-backdrop="static" data-bs-keyboard="false">
+      <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="search-modal-label">Search</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <form action="#" method="get" class="d-flex">
+              <input type="search" class="form-control me-2" placeholder="Type to search..." aria-label="Search">
+              <button type="submit" class="btn btn-primary">Go</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section class="mt-10">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-sm-12 col-md-6 col-lg-6 mt-10">
+            <div class="card border-0">
+              <div class="card-body">
+                <button class="text-white bg-danger p-1 rounded-3 border-0">
+                  Education
+                </button>
+                <h1 class="card-title" style="font-size: 4.5rem">
+                  Limitless learning at your fingertips
+                </h1>
+                <p class="card-text" style="font-size: 1.2rem">
+                  Online learning and teaching marketplace with 5K+ courses
+                  10M students. Taught by experts to help you acquire new
+                  skills.
+                </p>
+                <div class="d-flex">
+                  <button class="btn btn-danger me-3">Get Started</button>
+                  <button class="btn btn-outline-dark">
+                    <i class="fa-solid fa-play"></i> Whach video
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-6">
+            <div class="card border-0">
+              <img src="assets/img/herobanner-lina.png" alt="" class="img-fluid position-relative" />
+              <img src="assets/img/frame-instructor.png" alt="" class="img-fluid position-absolute top-0"
+                style="left: 10%" />
+              <img src="assets/img/frame-student.png" alt="" class="img-fluid position-absolute" style="top: 70%" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-10">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-sm-12 col-md-6 col-lg-3">
+            <div class="card px-3 border-0" style="background-color: rgba(251, 164, 235, 0.985)">
+              <div class="card-body d-flex align-items-center">
+                <i class="fa-solid fa-desktop text-warning opacity-75 me-3" style="font-size: 5rem"></i>
+                <div class="text-dark">
+                  <h2 class="card-title">100+</h2>
+                  <p class="card-text fs-5">Study Courses</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-3">
+            <div class="card px-3 border-0" style="background-color: rgb(105, 238, 245)">
+              <div class="card-body d-flex align-items-center">
+                <i class="fa-solid fa-user-tie me-3 text-danger" style="font-size: 5rem"></i>
+                <div class="text-dark">
+                  <h2 class="card-title">50+</h2>
+                  <p class="card-text fs-5">Expert Teacher</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-3">
+            <div class="card px-3 border-0" style="background-color: rgba(10, 267, 290)">
+              <div class="card-body d-flex align-items-center">
+                <i class="fa-solid fa-user-graduate text-primary opacity-50 me-3" style="font-size: 5rem"></i>
+                <div class="text-dark">
+                  <h2 class="card-title">5000+</h2>
+                  <p class="card-text fs-5">Students</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-12 col-md-6 col-lg-3">
+            <div class="card px-3 border-0" style="background-color: rgba(231, 149, 176, 0.568)">
+              <div class="card-body d-flex align-items-center">
+                <i class="fa-solid fa-circle-check text-success me-3 opacity-50" style="font-size: 5rem"></i>
+                <div class="text-dark">
+                  <h2 class="card-title">3000+</h2>
+                  <p class="card-text fs-5">Certified</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- .<div class="btn-group">
+      
+    </div> -->
+    <!-- nav&tap -->
+    <section class="mt-3">
+            <div class="container">
+                <div class="col-lg-12">
+                    <h1 class="text-center fs-1 fw-bold">Most Popular Courses</h1>
+                    <p class="text-center">Choose courses from specialist organizations</p>
+                </div>
+            </div>
+        </section>
+         <section>
+            <div class="container">
+                <div class="m-auto">
+                    <ul class="nav nav-tabs gap-3 justify-content-center border-none " id="myTab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active bg-black text-light" id="home-tab" data-bs-toggle="tab"
+                                data-bs-target="#home-tab-pane" type="button" role="tab" aria-controls="home-tab-pane"
+                                aria-selected="true">Web Design</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link bg-black text-light" id="profile-tab" data-bs-toggle="tab"
+                                data-bs-target="#profile-tab-pane" type="button" role="tab"
+                                aria-controls="profile-tab-pane" aria-selected="false">Mobile Application</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link bg-black text-light" id="contact-tab" data-bs-toggle="tab"
+                                data-bs-target="#contact-tab-pane" type="button" role="tab"
+                                aria-controls="contact-tab-pane" aria-selected="false">Programming</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link bg-black text-light " id="disabled-tab" data-bs-toggle="tab"
+                                data-bs-target="#c-tab-pane" type="button" role="tab" aria-controls="c-tab-pane"
+                                aria-selected="false">Cyber Security</button>
+                        </li>
+                    </ul>
+                </div>
+                <div class="tab-content" id="myTabContent">
+                    <div class="tab-pane fade show active" id="home-tab-pane" role="tabpanel" aria-labelledby="home-tab"
+                        tabindex="0">
+                        <div class="container">
+                            <div class="row mt-3 g-3">
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course/course-html.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-danger">Beginner</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">HTML Web Desing </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                </div>
+                                                <p class="card-title ms-3">(120480)</p>
+                                                <h4 class="ms-auto text-danger">$59.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">03h 30m - 05h 00m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course/course-css.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-danger">Beginner</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">Web Desing </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star-half-stroke"></i>
+                                                </div>
+                                                <p class="card-title ms-3">(33099)</p>
+                                                <h4 class="ms-auto text-danger">$69.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">02h 00m - 03h 30m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course/course-laravel.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-danger">Beginner</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">Laravel </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star-half-stroke"></i>
+                                                </div>
+                                                <p class="card-title ms-3">(20090)</p>
+                                                <h4 class="ms-auto text-danger">$120.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">09h 00m - 10h 30m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course/course-javascript.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-primary">Advance</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">Javascript </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star"></i>
+                                                    <i class="fa-regular fa-star"></i>
+                                                </div>
+                                                <p class="card-title ms-3">(2100)</p>
+                                                <h4 class="ms-auto text-danger">$79.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">02h 00m - 03h 30m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course/course-react.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-primary">Coming soon</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">React JS </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star"></i>
+                                                    <i class="fa-regular fa-star"></i>
+                                                    <i class="fa-regular fa-star"></i>
+                                                </div>
+                                                <p class="card-title ms-3">(0)</p>
+                                                <h4 class="ms-auto text-danger">$120.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">02h 00m - 03h 30m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course/course-node.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-danger">Beginner</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">Node JS </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star-half-stroke"></i>
+                                                </div>
+                                                <p class="card-title ms-3">(33099)</p>
+                                                <h4 class="ms-auto text-danger">$119.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">02h 00m - 03h 30m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course/bootstrap.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-danger">Beginner</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">Web Desing </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star-half-stroke"></i>
+                                                </div>
+                                                <p class="card-title ms-3">(33099)</p>
+                                                <h4 class="ms-auto text-danger">$69.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">02h 00m - 03h 30m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course/course-angular.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-primary">Advance</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">Angular </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star-half-stroke"></i>
+
+                                                </div>
+                                                <p class="card-title ms-3">(33099)</p>
+                                                <h4 class="ms-auto text-danger">$99.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">02h 00m - 03h 30m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="tab-pane fade" id="profile-tab-pane" role="tabpanel" aria-labelledby="profile-tab"
+                        tabindex="0">
+                        <div class="container">
+                            <div class="row mt-3 g-3">
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course2/1.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-danger">Beginner</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">Responsive Web Design </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star-half-stroke"></i>
+
+                                                </div>
+                                                <p class="card-title ms-3">(33099)</p>
+                                                <h4 class="ms-auto text-danger">$69.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">03h 30m - 05h 00m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course2/2.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-danger">Beginner</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">Responsive Web Design </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star-half-stroke"></i>
+
+                                                </div>
+                                                <p class="card-title ms-3">(33099)</p>
+                                                <h4 class="ms-auto text-danger">$69.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">03h 30m - 05h 00m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course2/3.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-danger">Beginner</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">Responsive Web Design </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star-half-stroke"></i>
+
+                                                </div>
+                                                <p class="card-title ms-3">(33099)</p>
+                                                <h4 class="ms-auto text-danger">$69.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">03h 30m - 05h 00m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course2/4.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-danger">Beginner</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">Responsive Web Design </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star-half-stroke"></i>
+
+                                                </div>
+                                                <p class="card-title ms-3">(33099)</p>
+                                                <h4 class="ms-auto text-danger">$69.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">03h 30m - 05h 00m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course2/5.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-danger">Beginner</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">Responsive Web Design </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star-half-stroke"></i>
+
+                                                </div>
+                                                <p class="card-title ms-3">(33099)</p>
+                                                <h4 class="ms-auto text-danger">$69.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">03h 30m - 05h 00m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course2/6.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-danger">Beginner</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">Responsive Web Design </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star-half-stroke"></i>
+
+                                                </div>
+                                                <p class="card-title ms-3">(33099)</p>
+                                                <h4 class="ms-auto text-danger">$69.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">03h 30m - 05h 00m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="contact-tab-pane" role="tabpanel" aria-labelledby="contact-tab"
+                        tabindex="0">
+                        <div class="container">
+                            <div class="row mt-3 g-3">
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course1/1.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-danger">Beginner</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">C# </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star-half-stroke"></i>
+
+                                                </div>
+                                                <p class="card-title ms-3">(33099)</p>
+                                                <h4 class="ms-auto text-danger">$69.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">02h 00m - 03h 30m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course1/2.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-success">coming soon</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">C# Database </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star-half-stroke"></i>
+
+                                                </div>
+                                                <p class="card-title ms-3">(0)</p>
+                                                <h4 class="ms-auto text-danger">$99.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">02h 00m - 03h 30m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course1/3.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-danger">Beginner</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">Data Analysis </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star-half-stroke"></i>
+
+                                                </div>
+                                                <p class="card-title ms-3">(33099)</p>
+                                                <h4 class="ms-auto text-danger">$69.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">02h 00m - 03h 30m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course1/4.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-danger">Beginner</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">C++ </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star-half-stroke"></i>
+
+                                                </div>
+                                                <p class="card-title ms-3">(33099)</p>
+                                                <h4 class="ms-auto text-danger">$69.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">02h 00m - 03h 30m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="c-tab-pane" role="tabpanel" aria-labelledby="contact-tab"
+                        tabindex="0">
+                        <div class="container">
+                            <div class="row mt-3 g-3">
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course/course-css.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-danger">Beginner</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">Web Desing </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star-half-stroke"></i>
+                                                </div>
+                                                <p class="card-title ms-3">(33099)</p>
+                                                <h4 class="ms-auto text-danger">$69.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">02h 00m - 03h 30m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12 col-md-6 col-lg-3">
+                                    <div class="card">
+                                        <img src="assets/img/course/course-css.jpg" alt="" class="card-img-top">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="badge bg-danger">Beginner</span>
+                                                <i class="fa-light fa-heart"></i>
+                                            </div>
+                                            <h5 class="card-title">Web Desing </h5>
+                                            <p class="card-text">Discover start up how to create web pages.</p>
+                                            <div class="d-flex align-items-center justify-content-between`">
+                                                <div class="d-flex text-warning ">
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-solid fa-star"></i>
+                                                    <i class="fa-regular fa-star-half-stroke"></i>
+                                                </div>
+                                                <p class="card-title ms-3">(33099)</p>
+                                                <h4 class="ms-auto text-danger">$69.00</h4>
+                                            </div>
+                                        </div>
+                                        <div class="card-footer border-1 border-top-1 pb-0">
+                                            <div class="d-flex align-items-center">
+                                                <i class="fa-regular fa-clock text-danger"></i>
+                                                <p class="ms-2 card-text">02h 00m - 03h 30m</p>
+                                                <p class="ms-auto btn btn-sm btn-danger">See more</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+         <section class="container-fluid col-lg-12 bg-light mt-20">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <h2 class="fw-bold">Become an Instructor!</h2>
+                        <p>Speedily say has suitable disposal add boy. On forth doubt miles of child. Exercise joy man
+                            children rejoiced. Yet uncommonly his ten who diminution astonished.</p>
+                        <a href="" class="btn bg-danger fw-bold text-light">start Teaching today</a>
+                    </div>
+                    <div class="col-sm-12 col-lg-6">
+                        <img src="assets/img/herobanner_theany.png" alt="" class="m-left-">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="container">
+                <div class="row g-4 mt-lg-8">
+                    <div class="container-fluid py-lg-8 mt-5">
+                        <section class="feedback container">
+                            <div class="row">
+                                <div class=" col-lg-6">
+                                    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+                                        <div class="carousel-indicators">
+                                            <button data-bs-target="#carouselExampleControls" data-bs-slide-to="0"
+                                                class="active"></button>
+                                            <button data-bs-target="#carouselExampleControls"
+                                                data-bs-slide-to="1"></button>
+                                            <button data-bs-target="#carouselExampleControls"
+                                                data-bs-slide-to="2"></button>
+                                        </div>
+                                        <div class="carousel-inner">
+                                            <div class="carousel-item active">
+                                                <div class="row gy-3">
+                                                    <div class="col-md-6">
+                                                        <div class="card p-3 border-0 bg-transparent">
+                                                            <img src="assets/img/avata/avatar-1.jpg" alt=""
+                                                                class="card-img w-25 h-25 m-auto rounded-circle" />
+                                                            <div class="card-body bg-light rounded-5 mt-3">
+                                                                <p>
+                                                                    Moonlight newspaper up its enjoyment agreeable
+                                                                    depending. Timed voice share led him to widen
+                                                                    noisy young. At weddings believed laughing
+                                                                </p>
+                                                                <div class="d-flex justify-content-center">
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-light fa-star text-warning"></i>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <div class="card p-3 border-0 bg-transparent">
+                                                            <img src="assets/img/avata/avatar-2.jpg" alt=""
+                                                                class="card-img w-25 h-25 m-auto rounded-circle" />
+                                                            <div class="card-body bg-light rounded-5 mt-3">
+                                                                <p>
+                                                                    Moonlight newspaper up its enjoyment agreeable
+                                                                    depending. Timed voice share led him to widen
+                                                                    noisy young. At weddings believed laughing
+                                                                </p>
+                                                                <div class="d-flex justify-content-center">
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-light fa-star text-warning"></i>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="carousel-item">
+                                                <div class="row gy-3">
+                                                    <div class="col-md-6">
+                                                        <div class="card p-3 border-0 bg-transparent">
+                                                            <img src="assets/img/avata/avatar-3.jpg" alt=""
+                                                                class="card-img w-25 h-25 m-auto rounded-circle" />
+                                                            <div class="card-body bg-light rounded-5 mt-3">
+                                                                <p>
+                                                                    Moonlight newspaper up its enjoyment agreeable
+                                                                    depending. Timed voice share led him to widen
+                                                                    noisy young. At weddings believed laughing
+                                                                </p>
+                                                                <div class="d-flex justify-content-center">
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-light fa-star text-warning"></i>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <div class="card p-3 border-0 bg-transparent">
+                                                            <img src="assets/img/avata/avatar-4.jpg" alt=""
+                                                                class="card-img w-25 h-25 m-auto rounded-circle" />
+                                                            <div class="card-body bg-light rounded-5 mt-3">
+                                                                <p>
+                                                                    Moonlight newspaper up its enjoyment agreeable
+                                                                    depending. Timed voice share led him to widen
+                                                                    noisy young. At weddings believed laughing
+                                                                </p>
+                                                                <div class="d-flex justify-content-center">
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-light fa-star text-warning"></i>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="carousel-item">
+                                                <div class="row gy-3">
+                                                    <div class="col-md-6">
+                                                        <div class="card p-3 border-0 bg-transparent">
+                                                            <img src="assets/img/avata/avatar-5.jpg" alt=""
+                                                                class="card-img w-25 h-25 m-auto rounded-circle" />
+                                                            <div class="card-body bg-light rounded-5 mt-3">
+                                                                <p>
+                                                                    Moonlight newspaper up its enjoyment agreeable
+                                                                    depending. Timed voice share led him to widen
+                                                                    noisy young. At weddings believed laughing
+                                                                </p>
+                                                                <div class="d-flex justify-content-center">
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-light fa-star text-warning"></i>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <div class="card p-3 border-0 bg-transparent">
+                                                            <img src="assets/img/avata/avatar-6.jpg" alt=""
+                                                                class="card-img w-25 h-25 m-auto rounded-circle" />
+                                                            <div class="card-body bg-light rounded-5 mt-3">
+                                                                <p>
+                                                                    Moonlight newspaper up its enjoyment agreeable
+                                                                    depending. Timed voice share led him to widen
+                                                                    noisy young. At weddings believed laughing
+                                                                </p>
+                                                                <div class="d-flex justify-content-center">
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-solid fa-star-sharp text-warning"></i>
+                                                                    <i class="fa-light fa-star text-warning"></i>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <h1 class="card-title fw-bold">Some valuable feedback from our students</h1>
+                                    <div class="card-text mt-lg-3">Supposing so be resolving breakfast am or perfectly.
+                                        It drew a
+                                        hill from me. Valley by oh twenty direct me so. Departure defective arranging
+                                        rapturous did
+                                        believe him all had supported. Family months lasted simple set nature vulgar
+                                        him. Picture
+                                        for attempt joy excited ten carried manners talking how.</div>
+                                    <button type="button" class="btn btn-danger mt-lg-3">View Reviews</button>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </section>
+  </main>
+   <footer class="bg-light container-fluid mt-20">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="mt-3">
+                        <img src="assets/img/logo.png" alt="" class="img-fluid logo-img">
+                        <p class="mt-3 ">Start, switch, or advance your career with more than 5,000 courses, Professional Certificates, and degrees from world-class universities and companies.</p>
+                    </div>
+                </div>
+                <div class="offset-lg-1 col-lg-2 col-md-3 col-6">
+                    <div class="mb-4">
+                        <!-- list -->
+                        <h3 class="fw-bold mb-3 text-dark mt-3">Company</h3>
+                        <ul class="list-unstyled nav nav-footer flex-column nav-x-0 ">
+                            <li><a href="#" class="nav-link">About</a></li>
+                            <li><a href="#" class="nav-link">Pricing</a></li>
+                            <li><a href="#" class="nav-link">Blog</a></li>
+                            <li><a href="#" class="nav-link">Careers</a></li>
+                            <li><a href="#" class="nav-link">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <div class="mb-4">
+                        <!-- list -->
+                        <h3 class="fw-bold mb-3 mt-3">Support</h3>
+                        <ul class="list-unstyled nav nav-footer flex-column nav-x-0">
+                            <li><a href="#" class="nav-link">Help and Support</a></li>
+                            <li><a href="#" class="nav-link">Become Instructor</a></li>
+                            <li><a href="#" class="nav-link">Get the app</a></li>
+                            <li><a href="#" class="nav-link">FAQ’s</a></li>
+                            <li><a href="#" class="nav-link">Tutorial</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-12">
+                    <!-- contact info -->
+                    <div class="mb-4">
+                        <h3 class="fw-bold mb-3 mt-3">Get in touch</h3>
+                        <p>54 St 606, Phnom Penh</p>
+                        <p class="mb-1">
+                            Email: <a href="#">anttraining2013@gmail.com</a>
+                        </p>
+                        <p>
+                            Phone:
+                            <span class="text-dark fw-semi-bold">(855) 016 / 010 666653</span>
+                        </p>
+                        <div class="d-flex">
+                            <a href="#"><img src="https://geeksui.codescandy.com/geeks/assets/images/svg/appstore.svg"
+                                    alt="" class="img-fluid" /></a>
+                            <a href="#" class="ms-2"><img
+                                    src="https://geeksui.codescandy.com/geeks/assets/images/svg/playstore.svg" alt=""
+                                    class="img-fluid" /></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row align-items-center g-0 border-top py-2 mt-6">
+                <!-- Desc -->
+                <div class="col-lg-10 col-12">
+                    <div class="d-lg-flex align-items-center">
+                        <div class="me-4">
+                            <span>© 2024 Lylay. All Rights Reserved</span>
+                        </div>
+                        <div>
+                            <nav class="nav nav-footer">
+                                <a class="nav-link ps-0" href="#">Privacy Policy</a>
+                                <a class="nav-link px-2 px-md-3" href="#">Cookie Notice </a>
+                                <a class="nav-link" href="#">Terms of Use</a>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Links -->
+            </div>
+        </div>
+    </footer>
+</body>
+
+
+<script src="assets/bootstrap-5.3.7/js/bootstrap.bundle.min.js"></script>
+<!-- aos -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- Initialize Swiper -->
+<script src="assets/js/script.js"></script>
+<script>
+  /*!
+   * Color mode toggler for Bootstrap's docs (https://getbootstrap.com/)
+   * Copyright 2011-2025 The Bootstrap Authors
+   * Licensed under the Creative Commons Attribution 3.0 Unported License.
+   */
+
+  (() => {
+    "use strict";
+
+    const getStoredTheme = () => localStorage.getItem("theme");
+    const setStoredTheme = (theme) => localStorage.setItem("theme", theme);
+
+    const getPreferredTheme = () => {
+      const storedTheme = getStoredTheme();
+      if (storedTheme) {
+        return storedTheme;
+      }
+
+      return window.matchMedia("(prefers-color-scheme: dark)").matches
+        ? "dark"
+        : "light";
+    };
+
+    const setTheme = (theme) => {
+      if (theme === "auto") {
+        document.documentElement.setAttribute(
+          "data-bs-theme",
+          window.matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light"
+        );
+      } else {
+        document.documentElement.setAttribute("data-bs-theme", theme);
+      }
+    };
+
+    setTheme(getPreferredTheme());
+
+    const showActiveTheme = (theme, focus = false) => {
+      const themeSwitcher = document.querySelector("#bd-theme");
+
+      if (!themeSwitcher) {
+        return;
+      }
+
+      const themeSwitcherText = document.querySelector("#bd-theme-text");
+      const activeThemeIcon = document.querySelector(
+        ".theme-icon-active use"
+      );
+      const btnToActive = document.querySelector(
+        `[data-bs-theme-value="${theme}"]`
+      );
+      const svgOfActiveBtn = btnToActive
+        .querySelector("svg use")
+        .getAttribute("href");
+
+      document
+        .querySelectorAll("[data-bs-theme-value]")
+        .forEach((element) => {
+          element.classList.remove("active");
+          element.setAttribute("aria-pressed", "false");
+        });
+
+      btnToActive.classList.add("active");
+      btnToActive.setAttribute("aria-pressed", "true");
+      activeThemeIcon.setAttribute("href", svgOfActiveBtn);
+      const themeSwitcherLabel = `${themeSwitcherText.textContent} (${btnToActive.dataset.bsThemeValue})`;
+      themeSwitcher.setAttribute("aria-label", themeSwitcherLabel);
+
+      if (focus) {
+        themeSwitcher.focus();
+      }
+    };
+
+    window
+      .matchMedia("(prefers-color-scheme: dark)")
+      .addEventListener("change", () => {
+        const storedTheme = getStoredTheme();
+        if (storedTheme !== "light" && storedTheme !== "dark") {
+          setTheme(getPreferredTheme());
+        }
+      });
+
+    window.addEventListener("DOMContentLoaded", () => {
+      showActiveTheme(getPreferredTheme());
+
+      document.querySelectorAll("[data-bs-theme-value]").forEach((toggle) => {
+        toggle.addEventListener("click", () => {
+          const theme = toggle.getAttribute("data-bs-theme-value");
+          setStoredTheme(theme);
+          setTheme(theme);
+          showActiveTheme(theme, true);
+        });
+      });
+    });
+  })();
+</script>
+<script>
+  AOS.init();
+</script>
+
+</html>
